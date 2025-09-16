@@ -114,4 +114,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## Preview
 
-![Writings.dev Preview](preview.jpg)
+![Writings.dev Preview](preview.png)
